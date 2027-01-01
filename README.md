@@ -79,7 +79,7 @@ On the same computer, open:
 
 - **“Docker” errors** — Start Docker Desktop (or your Linux Docker service), wait until it is fully running, then run the command again.
 - **Telegram bot silent** — Open the log (`tmux attach -t condor`) and check that the token and admin id you entered are correct.
-- **Still stuck** — Ask on **[Discord](https://discord.hummingbot.io)** or open an issue on **[GitHub](https://github.com/hummingbot/deploy/issues)**.
+- **Still stuck** — Ask on **[Discord](https://discord.gg/hummingbot)** or open an issue on **[GitHub](https://github.com/hummingbot/deploy/issues)**.
 
 ---
 
@@ -114,7 +114,7 @@ bash setup.sh --upgrade
 ## More help
 
 - **Documentation:** [Hummingbot Docs](https://docs.hummingbot.org)  
-- **Discord:** [Hummingbot Discord](https://discord.hummingbot.io)  
+- **Discord:** [Hummingbot Discord](https://discord.gg/hummingbot)  
 - **Problems with this installer:** [GitHub — hummingbot/deploy](https://github.com/hummingbot/deploy/issues)
 
 ---
